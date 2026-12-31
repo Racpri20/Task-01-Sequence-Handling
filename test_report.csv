@@ -1,0 +1,2 @@
+header,length,A,T,G,C,U,GC_count,GC_percent,A_percent,T_percent,G_percent,C_percent,U_percent,other_or_ambiguous
+NC_045512.2_partial SARS-CoV-2 Wuhan-Hu-1 reference genome (first 700 nt excerpt),700,171,199,172,158,0,330,47.14285714285714,24.428571428571427,28.42857142857143,24.571428571428573,22.57142857142857,0.0,0
